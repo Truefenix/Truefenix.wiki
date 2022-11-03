@@ -1,0 +1,1 @@
+![](https://cdn.discordapp.com/attachments/762734968957829171/1037719007089938482/Linkedin_banner_geometrico_azul_e_preto.png)
